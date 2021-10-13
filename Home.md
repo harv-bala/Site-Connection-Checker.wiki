@@ -1,0 +1,2 @@
+##  Site Connection Checker Wiki
+This Wiki is a place to find any and all program diagrams, explanations and other useful information about SCC. It is here primarily for my own use while building the project, as a way to keep all of my information in one, easy-to-access place that is alongside the code.
